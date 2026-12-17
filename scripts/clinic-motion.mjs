@@ -29,7 +29,7 @@ const jump = async (s) =>
     );
 try {
   await go("/");
-  await $(".finder-frame img").waitFor();
+  await $(".finder-frame img").evaluate((image) => image.decode());
   const original = await $(".finder-frame img").getAttribute("alt");
   await page.getByRole("button", { name: "Lashes & brows" }).click();
   await $(".finder-related a[href='/treatments/microblading']").waitFor();
@@ -146,10 +146,25 @@ try {
   );
   await page.setViewportSize({ width: 390, height: 844 });
   await go("/");
-  await $(".concern-select select").selectOption("1");
+  const picker = page.getByRole("combobox", { name: "Choose a concern" });
+  await picker.click();
+  const options = page.getByRole("listbox", { name: "Concerns" });
+  assert.equal(await options.getByRole("option").count(), 5);
+  const background = (el) => getComputedStyle(el).backgroundImage;
+  const finderBackground = await $(".finder").evaluate(background);
+  assert.notEqual(finderBackground, "none");
+  assert.equal(await options.evaluate(background), finderBackground);
+  await page.getByRole("option", { name: "Unwanted hair" }).click();
   await $(".finder-action[href='/treatments/hair-removal']").waitFor();
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await $(".concern-select select").selectOption("3");
+  await picker.press("Enter");
+  await picker.press("End");
+  await picker.press("Escape");
+  assert.equal(await picker.innerText(), "Unwanted hair");
+  await picker.press("Enter");
+  await picker.press("End");
+  await picker.press("ArrowUp");
+  await picker.press("Enter");
   await $(".finder-action[href='/dermaloca-facials']").waitFor();
   assert.equal(
     await $(".finder-frame img").evaluate(

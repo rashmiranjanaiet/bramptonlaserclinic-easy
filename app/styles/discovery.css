@@ -214,7 +214,7 @@ html:has(#clinic-menu[open]) {
 /* One selection drives the portrait, related links and treatment rates. */
 .finder,
 .client-stories {
-  background:
+  --finder-background:
     radial-gradient(
       ellipse 44% 88% at 53% 62%,
       #f3dacf 0%,
@@ -222,6 +222,7 @@ html:has(#clinic-menu[open]) {
       transparent 99%
     ),
     linear-gradient(112deg, #fffaf5 17%, #fff6ef 72%, #fcf1e9);
+  background: var(--finder-background);
 }
 #home {
   --links-height: clamp(88px, 7.35vw, 136px);
@@ -281,7 +282,7 @@ html:has(#clinic-menu[open]) {
   text-align: left;
 }
 .concern-list button > svg:first-child,
-.concern-select > svg:first-child {
+.concern-select svg:first-child {
   width: 1.65em;
   height: 1.65em;
   color: var(--red);
@@ -577,35 +578,66 @@ main .results .photo-credit {
     display: none;
   }
   .concern-select {
-    display: flex;
-    align-items: center;
+    display: block;
     position: relative;
+    z-index: 3;
     color: #722139;
     font-size: 16px;
     font-weight: 500;
     width: 255px;
-    background: #f4dedb;
-    border-radius: 40px;
     margin-top: 14px;
   }
-  .concern-select svg {
-    position: absolute;
-    pointer-events: none;
-  }
-  .concern-select svg:first-child {
-    left: 1em;
-  }
-  .concern-select svg:last-child {
-    right: 1.2em;
-  }
-  .concern-select select {
-    appearance: none;
-    padding: 15px 42px 15px 56px;
-    width: 100%;
+  .concern-select button,
+  .concern-select [role="option"] {
+    display: flex;
+    align-items: center;
+    gap: 0.8em;
+    text-align: left;
     cursor: pointer;
-    border-radius: inherit;
-    background: none;
-    border: 0;
+    min-height: 46px;
+  }
+  .concern-select button {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 40px;
+    background: #f4dedb;
+    color: inherit;
+  }
+  .concern-select button:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 3px;
+  }
+  .concern-select svg:not(:first-child) {
+    flex: none;
+    margin-left: auto;
+  }
+  .concern-select button[aria-expanded="true"] svg:last-child {
+    transform: rotate(180deg);
+  }
+  .concern-select [role="listbox"] {
+    position: absolute;
+    inset: calc(100% + 8px) 0 auto;
+    background: var(--finder-background);
+    padding: 6px;
+    border: 1px solid #e2c5be;
+    border-radius: 22px;
+    box-shadow: 0 10px 24px #6720371c;
+    max-height: 58dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .concern-select [role="option"] {
+    padding: 8px 10px;
+    border-radius: 16px;
+  }
+  .concern-select [aria-selected="true"] {
+    color: #722139;
+    background: #f4dedb;
+    font-weight: 600;
+  }
+  .concern-select [data-active="true"]:not([aria-selected="true"]),
+  .concern-select [role="option"]:hover {
+    background: #f6e5df;
   }
   .finder-art {
     height: auto;
@@ -688,8 +720,8 @@ main .results .photo-credit {
   .concern-select {
     width: min(100%, 350px);
   }
-  .concern-select select {
-    padding-block: 13px;
+  .concern-select button {
+    padding-block: 12px;
   }
   .finder-art {
     width: min(76vw, 35svh, 336px);

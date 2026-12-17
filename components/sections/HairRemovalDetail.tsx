@@ -137,10 +137,10 @@ export default function HairRemovalDetail() {
                 fill
                 sizes="(max-width:760px) 90vw, 42vw"
               />
-              {/* A plain img keeps the supplied animated GIF playing after the fade. */}
+              {/* A plain img keeps the animated WebP playing after the fade. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/treatment-hair-animation.gif"
+                src="/images/treatment-hair-animation.webp"
                 alt="Animated illustration of light interacting with hair follicles in skin"
               />
             </div>

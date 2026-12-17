@@ -1,8 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
-import { ArrowRight, ArrowUpRight, ChevronDown, MoveRight } from "lucide-react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Check,
+  ChevronDown,
+  MoveRight,
+} from "lucide-react";
 import { facialDetails, serviceHref, services } from "@/data/clinic";
 import { priceSections } from "@/data/priceSections";
 
@@ -113,6 +119,112 @@ function DirectorySeal() {
   );
 }
 
+function ConcernPicker({
+  selected,
+  onSelect,
+}: {
+  selected: number;
+  onSelect: (index: number) => void;
+}) {
+  const [active, setActive] = useState<number | null>(null);
+  const open = active !== null;
+  const root = useRef<HTMLDivElement>(null);
+  const list = useRef<HTMLUListElement>(null);
+  const choice = concerns[selected];
+
+  useEffect(() => {
+    if (!open) return;
+    list.current?.scrollIntoView({ block: "nearest" });
+    function dismiss(event: PointerEvent) {
+      if (!root.current?.contains(event.target as Node)) setActive(null);
+    }
+    document.addEventListener("pointerdown", dismiss);
+    return () => document.removeEventListener("pointerdown", dismiss);
+  }, [open]);
+
+  useEffect(() => {
+    if (active !== null) {
+      list.current?.children[active]?.scrollIntoView({ block: "nearest" });
+    }
+  }, [active]);
+
+  function choose(index: number) {
+    onSelect(index);
+    setActive(null);
+  }
+
+  function navigate(event: KeyboardEvent<HTMLButtonElement>) {
+    const { key } = event;
+    if (event.ctrlKey || event.metaKey) return;
+    if (key === "ArrowDown" || key === "ArrowUp") {
+      const step = key === "ArrowDown" ? 1 : -1;
+      setActive(
+        active === null
+          ? selected
+          : (active + step + concerns.length) % concerns.length,
+      );
+    } else if (key === "Home" || key === "End") {
+      setActive(key === "Home" ? 0 : concerns.length - 1);
+    } else if (open && (key === "Enter" || key === " ")) {
+      choose(active);
+    } else if (open && key === "Escape") {
+      setActive(null);
+    } else if (/^[a-z]$/i.test(key)) {
+      const index = concerns.findIndex((item) =>
+        item.label.toLowerCase().startsWith(key.toLowerCase()),
+      );
+      if (index >= 0) setActive(index);
+    } else {
+      return;
+    }
+    event.preventDefault();
+  }
+
+  return (
+    <div ref={root} className="concern-select">
+      <button
+        type="button"
+        role="combobox"
+        aria-label="Choose a concern"
+        aria-expanded={open}
+        aria-controls="concern-options"
+        aria-activedescendant={open ? "concern-option-" + active : undefined}
+        onClick={() => setActive(open ? null : selected)}
+        onKeyDown={navigate}
+        onBlur={() => setActive(null)}
+      >
+        <ConcernIcon path={choice.icon} />
+        {choice.label}
+        <ChevronDown size={20} aria-hidden="true" />
+      </button>
+      <ul
+        ref={list}
+        id="concern-options"
+        role="listbox"
+        aria-label="Concerns"
+        hidden={!open}
+        data-lenis-prevent
+        onMouseDown={(event) => event.preventDefault()}
+      >
+        {concerns.map((option, i) => (
+          <li
+            key={option.label}
+            id={"concern-option-" + i}
+            role="option"
+            aria-selected={selected === i}
+            data-active={i === active}
+            onClick={() => choose(i)}
+          >
+            <ConcernIcon path={option.icon} />
+            {option.label}
+            {selected === i && <Check size={18} aria-hidden="true" />}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function TreatmentFinder() {
   const [selected, select] = useState(0);
   const choice = concerns[selected];
@@ -162,22 +274,7 @@ export default function TreatmentFinder() {
               </button>
             ))}
           </div>
-          <label className="concern-select">
-            <ConcernIcon path={choice.icon} />
-            <select
-              aria-label="Choose a concern"
-              aria-controls="finder-result"
-              value={selected}
-              onChange={(event) => select(Number(event.target.value))}
-            >
-              {concerns.map((option, i) => (
-                <option value={i} key={option.label}>
-                  {option.label}
-                </option>
-              ))}
-            </select>
-            <ChevronDown size={20} aria-hidden="true" />
-          </label>
+          <ConcernPicker selected={selected} onSelect={select} />
         </div>
         <div className="finder-art">
           <div className="finder-frame">

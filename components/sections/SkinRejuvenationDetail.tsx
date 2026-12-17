@@ -173,7 +173,7 @@ export default function SkinRejuvenationDetail() {
       <section className="skin-detail-hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/skin-cleansing-sequence.gif"
+          src="/images/skin-cleansing-sequence.webp"
           alt="Animated skincare cleansing sequence"
         />
         <div>
@@ -225,7 +225,7 @@ export default function SkinRejuvenationDetail() {
           <figure>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/skin-vascular-progression.gif"
+              src="/images/skin-vascular-progression.webp"
               alt="Animated illustration of light targeting a blood vessel beneath skin"
             />
             <figcaption>

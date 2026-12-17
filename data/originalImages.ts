@@ -11,7 +11,7 @@ export type OriginalImage = {
 };
 export const originalImages: OriginalImage[] = [
   {
-    src: "/original-images/gallery/acne_big/1.jpg",
+    src: "/original-images/gallery/acne_big/1.avif",
     category: "Acne",
     label: "1",
     width: 590,
@@ -21,7 +21,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/10.jpg",
+    src: "/original-images/gallery/acne_big/10.avif",
     category: "Acne",
     label: "10",
     width: 590,
@@ -31,7 +31,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/11.jpg",
+    src: "/original-images/gallery/acne_big/11.avif",
     category: "Acne",
     label: "11",
     width: 590,
@@ -41,7 +41,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/2.jpg",
+    src: "/original-images/gallery/acne_big/2.avif",
     category: "Acne",
     label: "2",
     width: 590,
@@ -51,7 +51,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/3.jpg",
+    src: "/original-images/gallery/acne_big/3.avif",
     category: "Acne",
     label: "3",
     width: 590,
@@ -61,7 +61,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/4.jpg",
+    src: "/original-images/gallery/acne_big/4.avif",
     category: "Acne",
     label: "4",
     width: 590,
@@ -71,7 +71,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/5.jpg",
+    src: "/original-images/gallery/acne_big/5.avif",
     category: "Acne",
     label: "5",
     width: 590,
@@ -81,7 +81,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/6.jpg",
+    src: "/original-images/gallery/acne_big/6.avif",
     category: "Acne",
     label: "6",
     width: 589,
@@ -91,7 +91,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/7.jpg",
+    src: "/original-images/gallery/acne_big/7.avif",
     category: "Acne",
     label: "7",
     width: 590,
@@ -101,7 +101,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/8.jpg",
+    src: "/original-images/gallery/acne_big/8.avif",
     category: "Acne",
     label: "8",
     width: 590,
@@ -111,7 +111,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/acne_big/9.jpg",
+    src: "/original-images/gallery/acne_big/9.avif",
     category: "Acne",
     label: "9",
     width: 590,
@@ -121,7 +121,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fat_big/1.jpg",
+    src: "/original-images/gallery/fat_big/1.avif",
     category: "Fat",
     label: "1",
     width: 590,
@@ -131,7 +131,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fat_big/2.jpg",
+    src: "/original-images/gallery/fat_big/2.avif",
     category: "Fat",
     label: "2",
     width: 590,
@@ -141,7 +141,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fat_big/3.jpg",
+    src: "/original-images/gallery/fat_big/3.avif",
     category: "Fat",
     label: "3",
     width: 590,
@@ -151,7 +151,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fat_big/4.jpg",
+    src: "/original-images/gallery/fat_big/4.avif",
     category: "Fat",
     label: "4",
     width: 590,
@@ -161,7 +161,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fat_big/5.jpg",
+    src: "/original-images/gallery/fat_big/5.avif",
     category: "Fat",
     label: "5",
     width: 590,
@@ -171,7 +171,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fat_big/6.jpg",
+    src: "/original-images/gallery/fat_big/6.avif",
     category: "Fat",
     label: "6",
     width: 590,
@@ -181,7 +181,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/1.jpg",
+    src: "/original-images/gallery/fractional_big/1.avif",
     category: "Fractional",
     label: "1",
     width: 590,
@@ -192,7 +192,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/10.jpg",
+    src: "/original-images/gallery/fractional_big/10.avif",
     category: "Fractional",
     label: "10",
     width: 590,
@@ -203,7 +203,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/11.jpg",
+    src: "/original-images/gallery/fractional_big/11.avif",
     category: "Fractional",
     label: "11",
     width: 590,
@@ -214,7 +214,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/2.jpg",
+    src: "/original-images/gallery/fractional_big/2.avif",
     category: "Fractional",
     label: "2",
     width: 590,
@@ -225,7 +225,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/3.jpg",
+    src: "/original-images/gallery/fractional_big/3.avif",
     category: "Fractional",
     label: "3",
     width: 590,
@@ -236,7 +236,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/4.jpg",
+    src: "/original-images/gallery/fractional_big/4.avif",
     category: "Fractional",
     label: "4",
     width: 590,
@@ -247,7 +247,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/5.jpg",
+    src: "/original-images/gallery/fractional_big/5.avif",
     category: "Fractional",
     label: "5",
     width: 590,
@@ -258,7 +258,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/6.jpg",
+    src: "/original-images/gallery/fractional_big/6.avif",
     category: "Fractional",
     label: "6",
     width: 590,
@@ -269,7 +269,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/7.jpg",
+    src: "/original-images/gallery/fractional_big/7.avif",
     category: "Fractional",
     label: "7",
     width: 590,
@@ -280,7 +280,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/8.jpg",
+    src: "/original-images/gallery/fractional_big/8.avif",
     category: "Fractional",
     label: "8",
     width: 590,
@@ -291,7 +291,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_big/9.jpg",
+    src: "/original-images/gallery/fractional_big/9.avif",
     category: "Fractional",
     label: "9",
     width: 590,
@@ -302,7 +302,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_non_big/1.jpg",
+    src: "/original-images/gallery/fractional_non_big/1.avif",
     category: "Fractional Non",
     label: "1",
     width: 590,
@@ -313,7 +313,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_non_big/2.jpg",
+    src: "/original-images/gallery/fractional_non_big/2.avif",
     category: "Fractional Non",
     label: "2",
     width: 590,
@@ -324,7 +324,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_non_big/3.jpg",
+    src: "/original-images/gallery/fractional_non_big/3.avif",
     category: "Fractional Non",
     label: "3",
     width: 590,
@@ -335,7 +335,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_non_big/4.jpg",
+    src: "/original-images/gallery/fractional_non_big/4.avif",
     category: "Fractional Non",
     label: "4",
     width: 590,
@@ -346,7 +346,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_non_big/5.jpg",
+    src: "/original-images/gallery/fractional_non_big/5.avif",
     category: "Fractional Non",
     label: "5",
     width: 590,
@@ -357,7 +357,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_non_big/6.jpg",
+    src: "/original-images/gallery/fractional_non_big/6.avif",
     category: "Fractional Non",
     label: "6",
     width: 590,
@@ -368,7 +368,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_non_big/7.jpg",
+    src: "/original-images/gallery/fractional_non_big/7.avif",
     category: "Fractional Non",
     label: "7",
     width: 590,
@@ -379,7 +379,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/fractional_non_big/8.jpg",
+    src: "/original-images/gallery/fractional_non_big/8.avif",
     category: "Fractional Non",
     label: "8",
     width: 590,
@@ -390,7 +390,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/1.jpg",
+    src: "/original-images/gallery/hair_removal_big/1.avif",
     category: "Hair Removal",
     label: "1",
     width: 590,
@@ -401,7 +401,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/2.jpg",
+    src: "/original-images/gallery/hair_removal_big/2.avif",
     category: "Hair Removal",
     label: "2",
     width: 590,
@@ -412,7 +412,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/3.jpg",
+    src: "/original-images/gallery/hair_removal_big/3.avif",
     category: "Hair Removal",
     label: "3",
     width: 590,
@@ -423,7 +423,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/4.jpg",
+    src: "/original-images/gallery/hair_removal_big/4.avif",
     category: "Hair Removal",
     label: "4",
     width: 590,
@@ -434,7 +434,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/5.jpg",
+    src: "/original-images/gallery/hair_removal_big/5.avif",
     category: "Hair Removal",
     label: "5",
     width: 590,
@@ -445,7 +445,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/6.jpg",
+    src: "/original-images/gallery/hair_removal_big/6.avif",
     category: "Hair Removal",
     label: "6",
     width: 590,
@@ -456,7 +456,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/7.jpg",
+    src: "/original-images/gallery/hair_removal_big/7.avif",
     category: "Hair Removal",
     label: "7",
     width: 590,
@@ -467,7 +467,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/8.jpg",
+    src: "/original-images/gallery/hair_removal_big/8.avif",
     category: "Hair Removal",
     label: "8",
     width: 590,
@@ -478,7 +478,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/hair_removal_big/9.jpg",
+    src: "/original-images/gallery/hair_removal_big/9.avif",
     category: "Hair Removal",
     label: "9",
     width: 590,
@@ -489,7 +489,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/1.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/1.avif",
     category: "Laser Liposuction",
     label: "1",
     width: 590,
@@ -500,7 +500,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/10.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/10.avif",
     category: "Laser Liposuction",
     label: "10",
     width: 590,
@@ -511,7 +511,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/11.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/11.avif",
     category: "Laser Liposuction",
     label: "11",
     width: 590,
@@ -522,7 +522,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/12.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/12.avif",
     category: "Laser Liposuction",
     label: "12",
     width: 590,
@@ -533,7 +533,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/13.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/13.avif",
     category: "Laser Liposuction",
     label: "13",
     width: 590,
@@ -544,7 +544,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/14.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/14.avif",
     category: "Laser Liposuction",
     label: "14",
     width: 590,
@@ -555,7 +555,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/15.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/15.avif",
     category: "Laser Liposuction",
     label: "15",
     width: 590,
@@ -566,7 +566,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/16.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/16.avif",
     category: "Laser Liposuction",
     label: "16",
     width: 590,
@@ -577,7 +577,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/17.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/17.avif",
     category: "Laser Liposuction",
     label: "17",
     width: 590,
@@ -588,7 +588,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/18.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/18.avif",
     category: "Laser Liposuction",
     label: "18",
     width: 590,
@@ -599,7 +599,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/19.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/19.avif",
     category: "Laser Liposuction",
     label: "19",
     width: 590,
@@ -610,7 +610,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/2.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/2.avif",
     category: "Laser Liposuction",
     label: "2",
     width: 590,
@@ -621,7 +621,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/20.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/20.avif",
     category: "Laser Liposuction",
     label: "20",
     width: 590,
@@ -632,7 +632,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/21.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/21.avif",
     category: "Laser Liposuction",
     label: "21",
     width: 590,
@@ -643,7 +643,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/22.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/22.avif",
     category: "Laser Liposuction",
     label: "22",
     width: 590,
@@ -654,7 +654,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/23.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/23.avif",
     category: "Laser Liposuction",
     label: "23",
     width: 590,
@@ -665,7 +665,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/24.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/24.avif",
     category: "Laser Liposuction",
     label: "24",
     width: 590,
@@ -676,7 +676,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/3.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/3.avif",
     category: "Laser Liposuction",
     label: "3",
     width: 590,
@@ -687,7 +687,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/4.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/4.avif",
     category: "Laser Liposuction",
     label: "4",
     width: 590,
@@ -698,7 +698,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/5.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/5.avif",
     category: "Laser Liposuction",
     label: "5",
     width: 590,
@@ -709,7 +709,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/6.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/6.avif",
     category: "Laser Liposuction",
     label: "6",
     width: 590,
@@ -720,7 +720,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/7.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/7.avif",
     category: "Laser Liposuction",
     label: "7",
     width: 590,
@@ -731,7 +731,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/8.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/8.avif",
     category: "Laser Liposuction",
     label: "8",
     width: 590,
@@ -742,7 +742,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_liposuction_big/9.jpg",
+    src: "/original-images/gallery/laser_liposuction_big/9.avif",
     category: "Laser Liposuction",
     label: "9",
     width: 590,
@@ -753,7 +753,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_scar_big/1.jpg",
+    src: "/original-images/gallery/laser_scar_big/1.avif",
     category: "Laser Scar",
     label: "1",
     width: 590,
@@ -764,7 +764,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_scar_big/2.jpg",
+    src: "/original-images/gallery/laser_scar_big/2.avif",
     category: "Laser Scar",
     label: "2",
     width: 590,
@@ -775,7 +775,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_scar_big/3.jpg",
+    src: "/original-images/gallery/laser_scar_big/3.avif",
     category: "Laser Scar",
     label: "3",
     width: 590,
@@ -786,7 +786,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_scar_big/4.jpg",
+    src: "/original-images/gallery/laser_scar_big/4.avif",
     category: "Laser Scar",
     label: "4",
     width: 590,
@@ -797,7 +797,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_scar_big/5.jpg",
+    src: "/original-images/gallery/laser_scar_big/5.avif",
     category: "Laser Scar",
     label: "5",
     width: 590,
@@ -808,7 +808,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_scar_big/6.jpg",
+    src: "/original-images/gallery/laser_scar_big/6.avif",
     category: "Laser Scar",
     label: "6",
     width: 590,
@@ -819,7 +819,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/laser_scar_big/7.jpg",
+    src: "/original-images/gallery/laser_scar_big/7.avif",
     category: "Laser Scar",
     label: "7",
     width: 590,
@@ -830,7 +830,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/leg_veins_big/1.jpg",
+    src: "/original-images/gallery/leg_veins_big/1.avif",
     category: "Leg Veins",
     label: "1",
     width: 590,
@@ -841,7 +841,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/leg_veins_big/2.jpg",
+    src: "/original-images/gallery/leg_veins_big/2.avif",
     category: "Leg Veins",
     label: "2",
     width: 590,
@@ -852,7 +852,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/leg_veins_big/3.jpg",
+    src: "/original-images/gallery/leg_veins_big/3.avif",
     category: "Leg Veins",
     label: "3",
     width: 590,
@@ -863,7 +863,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/photofacial_big/1.jpg",
+    src: "/original-images/gallery/photofacial_big/1.avif",
     category: "Photofacial",
     label: "1",
     width: 590,
@@ -874,7 +874,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/photofacial_big/2.jpg",
+    src: "/original-images/gallery/photofacial_big/2.avif",
     category: "Photofacial",
     label: "2",
     width: 590,
@@ -885,7 +885,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/photofacial_big/3.jpg",
+    src: "/original-images/gallery/photofacial_big/3.avif",
     category: "Photofacial",
     label: "3",
     width: 590,
@@ -896,7 +896,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/photofacial_big/4.jpg",
+    src: "/original-images/gallery/photofacial_big/4.avif",
     category: "Photofacial",
     label: "4",
     width: 590,
@@ -907,7 +907,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/photofacial_big/5.jpg",
+    src: "/original-images/gallery/photofacial_big/5.avif",
     category: "Photofacial",
     label: "5",
     width: 590,
@@ -918,7 +918,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/photofacial_big/6.jpg",
+    src: "/original-images/gallery/photofacial_big/6.avif",
     category: "Photofacial",
     label: "6",
     width: 590,
@@ -929,7 +929,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/1.jpg",
+    src: "/original-images/gallery/pigmented_big/1.avif",
     category: "Pigmented",
     label: "1",
     width: 590,
@@ -940,7 +940,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/2.jpg",
+    src: "/original-images/gallery/pigmented_big/2.avif",
     category: "Pigmented",
     label: "2",
     width: 590,
@@ -951,7 +951,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/3.jpg",
+    src: "/original-images/gallery/pigmented_big/3.avif",
     category: "Pigmented",
     label: "3",
     width: 590,
@@ -962,7 +962,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/4.jpg",
+    src: "/original-images/gallery/pigmented_big/4.avif",
     category: "Pigmented",
     label: "4",
     width: 590,
@@ -973,7 +973,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/5.jpg",
+    src: "/original-images/gallery/pigmented_big/5.avif",
     category: "Pigmented",
     label: "5",
     width: 590,
@@ -984,7 +984,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/6.jpg",
+    src: "/original-images/gallery/pigmented_big/6.avif",
     category: "Pigmented",
     label: "6",
     width: 590,
@@ -995,7 +995,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/7.jpg",
+    src: "/original-images/gallery/pigmented_big/7.avif",
     category: "Pigmented",
     label: "7",
     width: 590,
@@ -1006,7 +1006,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/8.jpg",
+    src: "/original-images/gallery/pigmented_big/8.avif",
     category: "Pigmented",
     label: "8",
     width: 590,
@@ -1017,7 +1017,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/pigmented_big/9.jpg",
+    src: "/original-images/gallery/pigmented_big/9.avif",
     category: "Pigmented",
     label: "9",
     width: 590,
@@ -1028,7 +1028,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/soft_tissue_big/1.jpg",
+    src: "/original-images/gallery/soft_tissue_big/1.avif",
     category: "Soft Tissue",
     label: "1",
     width: 590,
@@ -1039,7 +1039,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/soft_tissue_big/2.jpg",
+    src: "/original-images/gallery/soft_tissue_big/2.avif",
     category: "Soft Tissue",
     label: "2",
     width: 590,
@@ -1050,7 +1050,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/soft_tissue_big/3.jpg",
+    src: "/original-images/gallery/soft_tissue_big/3.avif",
     category: "Soft Tissue",
     label: "3",
     width: 590,
@@ -1061,7 +1061,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/soft_tissue_big/4.jpg",
+    src: "/original-images/gallery/soft_tissue_big/4.avif",
     category: "Soft Tissue",
     label: "4",
     width: 590,
@@ -1072,7 +1072,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/soft_tissue_big/5.jpg",
+    src: "/original-images/gallery/soft_tissue_big/5.avif",
     category: "Soft Tissue",
     label: "5",
     width: 590,
@@ -1083,7 +1083,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/soft_tissue_big/6.jpg",
+    src: "/original-images/gallery/soft_tissue_big/6.avif",
     category: "Soft Tissue",
     label: "6",
     width: 590,
@@ -1094,7 +1094,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/soft_tissue_big/7.jpg",
+    src: "/original-images/gallery/soft_tissue_big/7.avif",
     category: "Soft Tissue",
     label: "7",
     width: 590,
@@ -1105,7 +1105,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/stretch_marks_big/1.jpg",
+    src: "/original-images/gallery/stretch_marks_big/1.avif",
     category: "Stretch Marks",
     label: "1",
     width: 590,
@@ -1116,7 +1116,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/stretch_marks_big/2.jpg",
+    src: "/original-images/gallery/stretch_marks_big/2.avif",
     category: "Stretch Marks",
     label: "2",
     width: 590,
@@ -1127,7 +1127,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/stretch_marks_big/3.jpg",
+    src: "/original-images/gallery/stretch_marks_big/3.avif",
     category: "Stretch Marks",
     label: "3",
     width: 590,
@@ -1138,7 +1138,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/stretch_marks_big/4.jpg",
+    src: "/original-images/gallery/stretch_marks_big/4.avif",
     category: "Stretch Marks",
     label: "4",
     width: 590,
@@ -1149,7 +1149,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/stretch_marks_big/5.jpg",
+    src: "/original-images/gallery/stretch_marks_big/5.avif",
     category: "Stretch Marks",
     label: "5",
     width: 590,
@@ -1160,7 +1160,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/vascular_lesions_big/1.jpg",
+    src: "/original-images/gallery/vascular_lesions_big/1.avif",
     category: "Vascular Lesions",
     label: "1",
     width: 590,
@@ -1171,7 +1171,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/vascular_lesions_big/2.jpg",
+    src: "/original-images/gallery/vascular_lesions_big/2.avif",
     category: "Vascular Lesions",
     label: "2",
     width: 590,
@@ -1182,7 +1182,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/vascular_lesions_big/3.jpg",
+    src: "/original-images/gallery/vascular_lesions_big/3.avif",
     category: "Vascular Lesions",
     label: "3",
     width: 590,
@@ -1193,7 +1193,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/vascular_lesions_big/4.jpg",
+    src: "/original-images/gallery/vascular_lesions_big/4.avif",
     category: "Vascular Lesions",
     label: "4",
     width: 590,
@@ -1204,7 +1204,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/vascular_lesions_big/5.jpg",
+    src: "/original-images/gallery/vascular_lesions_big/5.avif",
     category: "Vascular Lesions",
     label: "5",
     width: 590,
@@ -1215,7 +1215,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/vascular_lesions_big/6.jpg",
+    src: "/original-images/gallery/vascular_lesions_big/6.avif",
     category: "Vascular Lesions",
     label: "6",
     width: 590,
@@ -1226,7 +1226,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/vascular_lesions_big/7.jpg",
+    src: "/original-images/gallery/vascular_lesions_big/7.avif",
     category: "Vascular Lesions",
     label: "7",
     width: 590,
@@ -1237,7 +1237,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/gallery/vascular_lesions_big/8.jpg",
+    src: "/original-images/gallery/vascular_lesions_big/8.avif",
     category: "Vascular Lesions",
     label: "8",
     width: 590,
@@ -1589,7 +1589,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/2.webp",
+    src: "/original-images/images/header/2.avif",
     category: "Homepage & Banners",
     label: "2",
     width: 1920,
@@ -1599,7 +1599,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/3.webp",
+    src: "/original-images/images/header/3.avif",
     category: "Homepage & Banners",
     label: "3",
     width: 1920,
@@ -1609,7 +1609,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/4.webp",
+    src: "/original-images/images/header/4.avif",
     category: "Homepage & Banners",
     label: "4",
     width: 1920,
@@ -1619,7 +1619,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/5.webp",
+    src: "/original-images/images/header/5.avif",
     category: "Homepage & Banners",
     label: "5",
     width: 1920,
@@ -1629,7 +1629,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/6.webp",
+    src: "/original-images/images/header/6.avif",
     category: "Homepage & Banners",
     label: "6",
     width: 1920,
@@ -1639,7 +1639,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/7.webp",
+    src: "/original-images/images/header/7.avif",
     category: "Homepage & Banners",
     label: "7",
     width: 1920,
@@ -1649,7 +1649,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/8.webp",
+    src: "/original-images/images/header/8.avif",
     category: "Homepage & Banners",
     label: "8",
     width: 1920,
@@ -1659,7 +1659,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/9.webp",
+    src: "/original-images/images/header/9.avif",
     category: "Homepage & Banners",
     label: "9",
     width: 1920,
@@ -1669,7 +1669,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/clinical.webp",
+    src: "/original-images/images/header/clinical.avif",
     category: "Homepage & Banners",
     label: "Clinical",
     width: 1920,
@@ -1679,7 +1679,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/facial.webp",
+    src: "/original-images/images/header/facial.avif",
     category: "Homepage & Banners",
     label: "Facial",
     width: 1920,
@@ -1689,7 +1689,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/price.webp",
+    src: "/original-images/images/header/price.avif",
     category: "Homepage & Banners",
     label: "Price",
     width: 1920,
@@ -1699,7 +1699,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/ser1.webp",
+    src: "/original-images/images/header/ser1.avif",
     category: "Homepage & Banners",
     label: "Ser1",
     width: 1920,
@@ -1709,7 +1709,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/ser2.webp",
+    src: "/original-images/images/header/ser2.avif",
     category: "Homepage & Banners",
     label: "Ser2",
     width: 1920,
@@ -1719,7 +1719,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/ser3.webp",
+    src: "/original-images/images/header/ser3.avif",
     category: "Homepage & Banners",
     label: "Ser3",
     width: 1920,
@@ -1729,7 +1729,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/ser4.webp",
+    src: "/original-images/images/header/ser4.avif",
     category: "Homepage & Banners",
     label: "Ser4",
     width: 1920,
@@ -1739,7 +1739,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/ser5.webp",
+    src: "/original-images/images/header/ser5.avif",
     category: "Homepage & Banners",
     label: "Ser5",
     width: 1920,
@@ -1749,7 +1749,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/testimonial.webp",
+    src: "/original-images/images/header/testimonial.avif",
     category: "Homepage & Banners",
     label: "Testimonial",
     width: 1920,
@@ -1760,7 +1760,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment.webp",
+    src: "/original-images/images/header/treatment.avif",
     category: "Homepage & Banners",
     label: "Treatment",
     width: 1920,
@@ -1771,7 +1771,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment1.webp",
+    src: "/original-images/images/header/treatment1.avif",
     category: "Homepage & Banners",
     label: "Treatment1",
     width: 1920,
@@ -1782,7 +1782,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment2.webp",
+    src: "/original-images/images/header/treatment2.avif",
     category: "Homepage & Banners",
     label: "Treatment2",
     width: 1920,
@@ -1793,7 +1793,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment3.webp",
+    src: "/original-images/images/header/treatment3.avif",
     category: "Homepage & Banners",
     label: "Treatment3",
     width: 1920,
@@ -1804,7 +1804,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment4.webp",
+    src: "/original-images/images/header/treatment4.avif",
     category: "Homepage & Banners",
     label: "Treatment4",
     width: 1920,
@@ -1815,7 +1815,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment5.webp",
+    src: "/original-images/images/header/treatment5.avif",
     category: "Homepage & Banners",
     label: "Treatment5",
     width: 1920,
@@ -1826,7 +1826,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment6.webp",
+    src: "/original-images/images/header/treatment6.avif",
     category: "Homepage & Banners",
     label: "Treatment6",
     width: 1920,
@@ -1837,7 +1837,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment7.webp",
+    src: "/original-images/images/header/treatment7.avif",
     category: "Homepage & Banners",
     label: "Treatment7",
     width: 1920,
@@ -1848,7 +1848,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment8.webp",
+    src: "/original-images/images/header/treatment8.avif",
     category: "Homepage & Banners",
     label: "Treatment8",
     width: 1920,
@@ -1859,7 +1859,7 @@ export const originalImages: OriginalImage[] = [
     kind: "photo",
   },
   {
-    src: "/original-images/images/header/treatment9.webp",
+    src: "/original-images/images/header/treatment9.avif",
     category: "Homepage & Banners",
     label: "Treatment9",
     width: 1920,

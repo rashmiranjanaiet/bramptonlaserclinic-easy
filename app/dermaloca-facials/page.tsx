@@ -21,7 +21,7 @@ export default function Page() {
         aria-label="Dermaloca Facials photography"
       >
         <Image
-          src="/original-images/images/header/facial.webp"
+          src="/original-images/images/header/facial.avif"
           alt="Facial mask being applied during a beauty treatment"
           fill
           priority

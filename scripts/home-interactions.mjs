@@ -47,7 +47,11 @@ try {
         await choice.click();
         assert.equal(await choice.getAttribute("aria-pressed"), "true");
       } else {
-        await p.locator(".concern-select select").selectOption(String(i));
+        const picker = p.getByRole("combobox", { name: "Choose a concern" });
+        await picker.click();
+        const list = p.getByRole("listbox", { name: "Concerns" });
+        await list.getByRole("option").nth(i).click();
+        assert.equal(await picker.getAttribute("aria-expanded"), "false");
       }
       portraits.add(
         await p.locator(".finder-frame img").evaluate(async (img) => {
