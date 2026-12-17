@@ -1,0 +1,10 @@
+node_modules
+.next
+*.tsbuildinfo
+.env*
+.vercel
+.DS_Store
+
+# Generated Next.js types and local preview files
+/next-env.d.ts
+/screenshots/

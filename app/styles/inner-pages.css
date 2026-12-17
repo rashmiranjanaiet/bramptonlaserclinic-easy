@@ -1,0 +1,372 @@
+.inner-hero {
+  background: var(--paper);
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.inner-hero:after {
+  content: "";
+  position: absolute;
+  width: 45vw;
+  height: 45vw;
+  max-width: 620px;
+  max-height: 620px;
+  border: 1px solid #e8b6b6;
+  border-radius: 50%;
+  right: -8vw;
+  top: -15vw;
+  box-shadow:
+    0 0 0 62px #f9efed,
+    0 0 0 63px #e8b6b6,
+    0 0 0 130px #f9efed,
+    0 0 0 131px #e8b6b6;
+  opacity: 0.65;
+  pointer-events: none;
+}
+.inner-hero h1 {
+  font-size: clamp(60px, 9vw, 140px);
+  z-index: 1;
+  white-space: normal;
+  margin: 0.25em 0;
+}
+.red-rule {
+  width: 92px;
+  height: 2px;
+  background: var(--red);
+}
+.closing,
+.testimony {
+  background: var(--paper);
+}
+.testimony {
+  min-height: 55svh;
+}
+.pricing table {
+  font-size: clamp(14px, 1.15vw, 19px);
+}
+.price-extra {
+  margin-top: 100px;
+  align-items: start;
+}
+.map-panel {
+  min-height: 470px;
+  background: #f4e9e5;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+  color: var(--red);
+  text-align: center;
+  padding: 35px;
+}
+.location-main {
+  padding-top: clamp(45px, 7vw, 110px);
+}
+.map-panel {
+  padding: 0;
+}
+.map-panel iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.map-intro {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 35px;
+  background: #f4e9e5;
+  animation: map-reveal 1.2s ease 1s forwards;
+}
+.map-intro > *:not(.map-lines) {
+  position: relative;
+  z-index: 1;
+}
+@keyframes map-reveal {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .map-intro {
+    animation-duration: 0.01ms;
+  }
+}
+#consultation form input,
+#consultation form textarea,
+#consultation form select {
+  border: 1px solid transparent;
+  border-bottom-color: #888;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: transparent;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+#consultation form input:focus,
+#consultation form textarea:focus,
+#consultation form select:focus {
+  outline: none;
+  background: #fff0f3;
+  border-color: #dc899a;
+  box-shadow: 0 0 0 3px #f9dce3;
+}
+.map-panel strong {
+  font-size: 27px;
+  color: #222;
+}
+.map-panel span {
+  color: #555;
+}
+.map-lines {
+  position: absolute;
+  inset: -20%;
+  background:
+    repeating-linear-gradient(
+      30deg,
+      transparent 0 68px,
+      #fff 69px 80px,
+      transparent 81px 125px
+    ),
+    repeating-linear-gradient(
+      115deg,
+      transparent 0 80px,
+      #fff 81px 93px,
+      transparent 94px 160px
+    );
+  opacity: 0.65;
+}
+.map-panel > *:not(.map-lines) {
+  z-index: 1;
+}
+#consultation {
+  background: var(--paper);
+}
+@media (max-width: 760px) {
+  .inner-hero {
+    min-height: 290px;
+  }
+  .price-extra {
+    margin-top: 50px;
+  }
+  .map-panel {
+    min-height: 360px;
+  }
+}
+.facial-intro {
+  background: var(--paper);
+}
+.facial-orbit {
+  height: 400px;
+  position: relative;
+}
+.facial-orbit .visual {
+  inset: -35px 0 0;
+}
+.facial-orbit span {
+  position: absolute;
+  bottom: 0;
+  left: 5%;
+  right: 5%;
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+.facial-list {
+  padding-top: 30px;
+}
+.facial-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8vw;
+  align-items: center;
+  padding: 2vw 0;
+  border-bottom: 1px solid #e1e1e1;
+}
+.facial-item:nth-child(even) .facial-image {
+  order: 2;
+}
+.facial-image {
+  position: relative;
+  aspect-ratio: 1.15;
+  background: var(--paper);
+  overflow: hidden;
+}
+.facial-image img {
+  object-fit: cover;
+  transition: transform 0.65s;
+}
+.facial-item:hover .facial-image img {
+  transform: scale(1.04);
+}
+.facial-copy h2 {
+  margin-top: 0.35em;
+}
+.facial-meta {
+  display: flex;
+  gap: 4vw;
+  margin: 30px 0 40px;
+  padding-top: 25px;
+  border-top: 1px solid #ddd;
+}
+.facial-meta div {
+  display: grid;
+  gap: 8px;
+}
+.facial-meta small {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #777;
+  font-size: 11px;
+}
+.facial-meta strong {
+  font-size: 24px;
+  font-weight: 450;
+}
+@media (max-width: 760px) {
+  .facial-orbit {
+    height: 320px;
+  }
+  .facial-item {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 16px 0;
+  }
+  .facial-item:nth-child(even) .facial-image {
+    order: 0;
+  }
+  .facial-image {
+    aspect-ratio: 1.3;
+  }
+  .facial-meta {
+    margin: 20px 0 27px;
+  }
+}
+.price-visuals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 70px;
+}
+.price-visual {
+  position: relative;
+  aspect-ratio: 1.6;
+  overflow: hidden;
+  background: var(--paper);
+}
+.price-visual img {
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.price-visual:hover img {
+  transform: scale(1.05);
+}
+.price-visual span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, #111a);
+  color: white;
+  padding: 38px 25px 22px;
+  font-size: clamp(20px, 2vw, 32px);
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+.price-visual svg {
+  flex-shrink: 0;
+}
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.guide > div {
+  position: relative;
+  aspect-ratio: 1.3;
+  overflow: hidden;
+}
+.guide img {
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.guide:hover img {
+  transform: scale(1.05);
+}
+.guide h3 {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: clamp(24px, 2.2vw, 38px);
+}
+.guide h3 svg {
+  width: 24px;
+  flex-shrink: 0;
+}
+.guide p {
+  font-size: 16px;
+}
+.treatment-guides {
+  background: var(--paper);
+}
+@media (max-width: 760px) {
+  .price-visuals,
+  .guide-grid {
+    grid-template-columns: 1fr;
+  }
+  .price-visual {
+    aspect-ratio: 1.8;
+  }
+}
+.price-area {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+.price-area img,
+.area-illustration {
+  width: 47px;
+  height: 47px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.area-illustration {
+  background: #fff7f4;
+  border: 1px solid #f1dad3;
+  border-radius: 50%;
+  padding: 3px;
+}
+.pricing td {
+  vertical-align: middle;
+}
+@media (max-width: 400px) {
+  .price-area {
+    gap: 5px;
+  }
+  .price-area img,
+  .area-illustration {
+    width: 32px;
+    height: 32px;
+  }
+  .pricing table {
+    font-size: 12px;
+  }
+}

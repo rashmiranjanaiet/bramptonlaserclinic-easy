@@ -1,0 +1,213 @@
+.hair-detail-hero {
+  height: clamp(460px, 52vw, 850px);
+  position: relative;
+  background: #fff;
+  overflow: hidden;
+}
+.hair-detail-hero img {
+  object-fit: cover;
+  object-position: center;
+}
+.hair-detail-content {
+  background: #fff;
+}
+.hair-detail-content > h1 {
+  font-size: clamp(62px, 7vw, 132px);
+  margin: 35px 0 50px;
+}
+.hair-detail-content h2 {
+  font-size: clamp(36px, 3.5vw, 64px);
+  line-height: 1.1;
+  margin: 65px 0 20px;
+}
+.hair-detail-content h3 {
+  font-size: clamp(23px, 2vw, 36px);
+  line-height: 1.2;
+  margin: 30px 0 15px;
+}
+.hair-detail-content p,
+.hair-detail-content li {
+  font-size: clamp(17px, 1.15vw, 21px);
+  line-height: 1.65;
+  color: #555;
+  max-width: 88ch;
+}
+.hair-solution {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6vw;
+  align-items: center;
+  margin-top: 50px;
+}
+.hair-animation-frame {
+  margin: 0;
+}
+.hair-animation-layers {
+  height: 420px;
+  position: relative;
+  overflow: hidden;
+  background: #f8eeeb;
+}
+.hair-animation-layers > img:first-child {
+  object-fit: cover;
+  object-position: left center;
+}
+.hair-animation-layers > img:last-child {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #f7eff0;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+.hair-animation-layers.is-visible > img:last-child {
+  opacity: 1;
+}
+.hair-animation-frame figcaption,
+.hair-examples figcaption {
+  font-size: 14px;
+  color: #666;
+  margin-top: 12px;
+}
+.hair-benefits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5vw;
+  margin: 80px 0;
+}
+.hair-benefits section {
+  border-top: 1px solid #ddd;
+}
+.hair-benefits ul {
+  padding-left: 1.3em;
+}
+.hair-examples {
+  margin: 100px 0;
+}
+.hair-examples > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 40px;
+}
+.hair-examples figure {
+  margin: 0;
+}
+.hair-examples img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 5px solid #a3060c;
+}
+.hair-studies {
+  margin: 100px 0;
+}
+.hair-studies > a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 28px;
+  background: linear-gradient(100deg, #fbf5f5, #efd2d8);
+  margin: 14px 0;
+}
+.hair-studies > a strong,
+.hair-studies > a small {
+  display: block;
+}
+.hair-studies > a strong {
+  font-size: clamp(18px, 1.3vw, 23px);
+}
+.hair-studies > a small {
+  font-size: 15px;
+  color: #666;
+  margin-top: 8px;
+}
+.hair-studies > a > span:last-child {
+  white-space: nowrap;
+  color: #ae0610;
+  font-weight: 700;
+}
+@media (max-width: 760px) {
+  .hair-detail-hero {
+    height: 420px;
+  }
+  .hair-detail-hero img {
+    object-position: 46% center;
+  }
+  .hair-solution,
+  .hair-benefits,
+  .hair-examples > div {
+    grid-template-columns: 1fr;
+  }
+  .hair-animation-layers {
+    height: 300px;
+  }
+  .hair-studies > a {
+    padding: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hair-animation-layers > img:last-child {
+    transition: none;
+  }
+}
+.hair-detail-hero {
+  height: clamp(340px, 32vw, 590px);
+  display: grid;
+  grid-template-columns: 38% 62%;
+  align-items: center;
+  padding-left: var(--pad);
+  overflow: hidden;
+}
+.hair-detail-hero-copy {
+  position: relative;
+  z-index: 1;
+  padding-right: 20px;
+}
+.hair-detail-hero-copy h1 {
+  font-size: clamp(42px, 4.2vw, 82px);
+  line-height: 1.02;
+  margin: 24px 0 12px;
+}
+.hair-detail-hero-copy p {
+  font-size: clamp(16px, 1.2vw, 21px);
+  color: #666;
+  line-height: 1.4;
+  max-width: 24ch;
+}
+.hair-detail-hero-photo {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.hair-detail-hero .hair-detail-hero-photo img {
+  object-fit: contain;
+  object-position: right center;
+}
+.hair-detail-content {
+  padding-top: clamp(45px, 5vw, 90px);
+}
+@media (max-width: 760px) {
+  .hair-detail-hero {
+    display: flex;
+    flex-direction: column-reverse;
+    height: auto;
+    padding: 0;
+  }
+  .hair-detail-hero-photo {
+    height: 190px;
+  }
+  .hair-detail-hero-copy {
+    padding: 20px var(--pad) 35px;
+    width: 100%;
+  }
+  .hair-detail-hero-copy h1 {
+    font-size: 44px;
+  }
+  .hair-detail-hero-copy p {
+    margin-bottom: 0;
+  }
+}

@@ -1,0 +1,1135 @@
+/* Editorial photography and moving type */
+.optics,
+.portrait-frame,
+.outgoing,
+.sweep,
+.aurora {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.optics {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s;
+}
+.portrait-frame img {
+  object-position: var(--focus);
+}
+.outgoing {
+  background-size: cover;
+}
+.cover-photo,
+.cover-type,
+.cover-type em {
+  animation: none;
+}
+.cover-photo {
+  overflow: hidden;
+}
+.cover .title-line,
+.cover h1 em {
+  display: block;
+}
+.cover .glyph,
+.cover-type p span {
+  display: inline-block;
+  white-space: pre;
+}
+.cover-type p span {
+  white-space: pre-wrap;
+}
+.cover-type p {
+  width: min(39vw, 24em);
+  text-wrap: pretty;
+}
+.cover .glyph {
+  transform-origin: 50% 85%;
+}
+.cover[data-slide="2"] h1 {
+  font-size: clamp(70px, 8.45vw, 154px);
+}
+.cover[data-slide="6"] h1 {
+  font-size: clamp(70px, 8.1vw, 148px);
+}
+.cover .play-toggle svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+.cover .slide-clock {
+  width: calc(var(--position) + 12.5%);
+}
+.service-ribbon {
+  display: flex;
+  overflow: hidden;
+  background: #491f2d;
+  color: #ffe8da;
+  padding: 15px 0;
+  line-height: 1;
+}
+.service-ribbon div,
+.service-ribbon span {
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+.service-ribbon span {
+  font: italic clamp(23px, 2.1vw, 38px)/1.2 var(--display);
+  white-space: nowrap;
+}
+.service-ribbon i {
+  font: 22px Georgia;
+  color: #e4ac83;
+  margin-inline: 3vw;
+}
+.aurora,
+.sweep {
+  pointer-events: none;
+}
+.aurora {
+  background:
+    radial-gradient(ellipse at 65% 50%, #ffd7ad 0%, transparent 53%),
+    radial-gradient(ellipse at 24% 10%, #f7beca, transparent 50%);
+  opacity: 0.35;
+}
+.sweep {
+  width: 66%;
+  height: 100%;
+  left: auto;
+  pointer-events: none;
+}
+.sweep path {
+  vector-effect: non-scaling-stroke;
+}
+@media (max-width: 700px) {
+  .portrait-frame img {
+    object-position: var(--small-focus);
+  }
+  .cover-type p {
+    width: 100%;
+    min-height: 3.25em;
+  }
+  .cover[data-slide="2"] h1,
+  .cover[data-slide="6"] h1 {
+    font-size: 15vw;
+  }
+  .cover[data-slide="2"] h1 {
+    padding-block: 0.52em;
+  }
+  .cover .sweep {
+    height: clamp(305px, 84vw, 450px);
+    width: 100%;
+    top: 0;
+  }
+  .cover .pager {
+    gap: 7px;
+  }
+  .cover .pager span {
+    width: 17vw;
+  }
+  .cover .pager b {
+    margin-left: 4px;
+  }
+}
+@media (max-width: 360px) {
+  .cover .pager button {
+    width: 33px;
+    height: 33px;
+  }
+  .cover .pager span {
+    width: 13vw;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sweep,
+  .aurora,
+  .play-toggle {
+    display: none !important;
+  }
+  .cover .glyph,
+  .cover-type p span {
+    display: inline;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cover .slide-clock {
+    animation: clockFill 6s linear both;
+  }
+  @keyframes clockFill {
+    from {
+      width: var(--position);
+    }
+    to {
+      width: calc(var(--position) + 12.5%);
+    }
+  }
+  .aurora {
+    animation: sky 7s ease-in-out infinite alternate;
+  }
+  @keyframes sky {
+    from {
+      translate: -24% 12%;
+      scale: 1.3;
+      opacity: 0.18;
+    }
+    to {
+      translate: 16% -8%;
+      scale: 1.5;
+      opacity: 0.59;
+    }
+  }
+  .sweep > g:first-child path {
+    stroke-dasharray: 55 110;
+    animation: brush 6s ease-in-out infinite;
+  }
+  @keyframes brush {
+    0% {
+      stroke-dashoffset: 55;
+    }
+    100% {
+      stroke-dashoffset: -110;
+    }
+  }
+  .cover .outgoing {
+    animation: oldSlide 1.1s both;
+  }
+  @keyframes oldSlide {
+    to {
+      opacity: 0;
+      scale: 1.15;
+      filter: blur(5px);
+    }
+  }
+  .cover .portrait-frame {
+    animation:
+      portraitWipe 1.4s cubic-bezier(0.18, 0.8, 0.24, 1) both,
+      slowPush 9s ease-in-out infinite alternate;
+    transform-origin: 60% 46%;
+  }
+  .cover[data-slide="1"] .portrait-frame,
+  .cover[data-slide="4"] .portrait-frame,
+  .cover[data-slide="7"] .portrait-frame {
+    animation-name: irisOpen, slowPush;
+  }
+  .cover[data-slide="2"] .portrait-frame,
+  .cover[data-slide="5"] .portrait-frame {
+    animation-name: curvedOpen, slowPush;
+  }
+  @keyframes portraitWipe {
+    from {
+      opacity: 0.2;
+      clip-path: polygon(95% 0, 100% 0, 100% 100%, 66% 100%);
+      transform: scale(1.23) translateX(6%);
+    }
+    to {
+      clip-path: polygon(-1% 0, 100% 0, 100% 100%, -36% 100%);
+      transform: none;
+    }
+  }
+  @keyframes irisOpen {
+    from {
+      clip-path: circle(0 at 58% 40%);
+      transform: scale(1.2);
+    }
+    to {
+      clip-path: circle(95% at 58% 40%);
+      transform: none;
+    }
+  }
+  @keyframes curvedOpen {
+    from {
+      clip-path: ellipse(55% 0% at 42% 0);
+      opacity: 0.3;
+    }
+    to {
+      clip-path: ellipse(115% 130% at 50% 0);
+      opacity: 1;
+    }
+  }
+  @keyframes slowPush {
+    from {
+      scale: 1.02;
+      translate: -0.4% 0;
+    }
+    to {
+      scale: 1.16;
+      translate: -3% 3%;
+    }
+  }
+  .cover .glyph {
+    animation: unfold 0.93s cubic-bezier(0.15, 0.76, 0.21, 1)
+      calc(var(--nth) * 48ms) both;
+  }
+  .cover em .glyph {
+    animation:
+      unfold 0.91s cubic-bezier(0.15, 0.76, 0.21, 1) calc(var(--nth) * 48ms)
+        both,
+      wave 4.9s calc(1.4s + var(--nth) * 65ms) infinite,
+      roseGold 4.3s calc(var(--nth) * 85ms) infinite;
+    color: var(--red);
+  }
+  @keyframes unfold {
+    from {
+      filter: blur(5px);
+      opacity: 0;
+      transform: perspective(440px) translateY(55%) rotateX(-86deg)
+        rotateZ(8deg);
+    }
+    to {
+      opacity: 1;
+      filter: blur(0);
+      transform: none;
+    }
+  }
+  @keyframes wave {
+    0%,
+    32%,
+    100% {
+      translate: 0;
+    }
+    12% {
+      translate: 0 -0.065em;
+    }
+    24% {
+      translate: 0 0.015em;
+    }
+  }
+  @keyframes roseGold {
+    0%,
+    65%,
+    100% {
+      color: var(--red);
+    }
+    79% {
+      color: #c57255;
+    }
+  }
+  .cover-type p span {
+    animation: wordIn 0.65s both;
+  }
+  @keyframes wordIn {
+    from {
+      opacity: 0;
+      translate: 0 16px;
+      filter: blur(4px);
+    }
+  }
+  .cover-actions {
+    animation: wordIn 0.8s 0.6s both;
+  }
+  .cover .pager b {
+    animation: unfold 0.7s both;
+  }
+  .service-ribbon div {
+    animation: procession 38s linear infinite;
+  }
+  @keyframes procession {
+    to {
+      transform: translateX(-100%);
+    }
+  }
+  .service-ribbon:is(:hover, [data-paused="true"]) div,
+  .cover[data-play="false"] :is(.aurora, .slide-clock, .sweep path) {
+    animation-play-state: paused;
+  }
+  .cover[data-play="false"] .portrait-frame {
+    animation-play-state: running, paused;
+  }
+  .cover[data-play="false"] em .glyph {
+    animation-play-state: running, paused, paused;
+  }
+  .cover[data-play="false"] .glint {
+    opacity: 0;
+  }
+}
+.sweep {
+  opacity: 0.77;
+}
+.cover .sweep {
+  mix-blend-mode: screen;
+}
+.cover .glyph {
+  overflow: visible;
+}
+.story {
+  --story: 1;
+  isolation: isolate;
+}
+.editorial-mosaic img + img {
+  opacity: 0;
+}
+.eyebrow .decode {
+  width: auto;
+  height: auto;
+  background: none;
+  white-space: nowrap;
+}
+.eyebrow .decode:after {
+  content: none;
+}
+.optics {
+  z-index: 1;
+}
+.lens-cursor,
+.light-dot,
+.light-ring {
+  position: fixed;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+  z-index: 105;
+  border-radius: 50%;
+  translate: -50% -50%;
+}
+.lens-cursor {
+  width: 40px;
+  height: 40px;
+  box-shadow:
+    0 0 15px #6b303251,
+    inset 0 0 9px #fffe;
+  opacity: 0;
+  border: 1px solid #fff;
+  transition: opacity 0.22s;
+}
+.lens-cursor.lit {
+  opacity: 0.96;
+}
+.light-dot {
+  width: 6px;
+  height: 6px;
+  background: #ffedce;
+  box-shadow: 0 0 7px #ffc07f;
+}
+.light-ring {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #fff;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .story .welcome-mosaic {
+    position: sticky;
+    top: var(--head);
+    min-height: min(80svh, 60vw);
+    padding-block: 5vw;
+  }
+  .story:after {
+    content: "";
+    height: 44svh;
+    display: block;
+  }
+  .story .editorial-mosaic {
+    transform: scale(calc(0.89 + var(--story) * 0.11));
+    border-radius: calc(120px - var(--story) * 98px);
+  }
+  .story .editorial-mosaic img {
+    transform: scale(calc(1.26 - var(--story) * 0.26));
+    object-fit: cover;
+  }
+  .story .editorial-mosaic img:nth-child(2) {
+    opacity: clamp(0, 4 - var(--story) * 4, 1);
+    clip-path: inset(0 0 calc(max(0%, (var(--story) - 0.68) * 315%)) 0);
+  }
+  .story .editorial-mosaic img:nth-child(3) {
+    opacity: clamp(0, 2.1 - var(--story) * 4, 1);
+    clip-path: inset(0 calc(max(0%, (var(--story) - 0.24) * 300%)) 0 0);
+  }
+  .story .editorial-mosaic + div {
+    translate: 0 calc(45px - var(--story) * 60px);
+  }
+  @media (max-width: 760px), (max-height: 640px) {
+    .story .welcome-mosaic {
+      top: auto;
+      position: relative;
+      padding-block: 10vw;
+    }
+    .story:after {
+      display: none;
+    }
+  }
+  .entry > div,
+  [data-scroll-card-image],
+  .plate,
+  .treatment-detail-image,
+  .hydration {
+    transition: transform 0.45s cubic-bezier(0.18, 0.85, 0.24, 1);
+    transform: perspective(900px) rotateX(var(--tilt-x, 0deg))
+      rotateY(var(--tilt-y, 0deg));
+  }
+  .entry > div:after,
+  [data-scroll-card-image]:after,
+  .plate:after,
+  .treatment-detail-image:after,
+  .hydration:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      circle at var(--px) var(--py),
+      #fff1d962,
+      transparent 37%
+    );
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    mix-blend-mode: soft-light;
+    z-index: 2;
+  }
+  main [data-tracking]:after {
+    opacity: 1;
+  }
+  main :is(.entry > div, [data-scroll-card-image], .plate) img {
+    transition:
+      translate 0.65s cubic-bezier(0.2, 0.72, 0.18, 1),
+      scale 0.6s;
+    translate: var(--tx, 0) var(--ty, 0);
+  }
+  .plate img,
+  .photo-story > img,
+  .price-feature-image img {
+    scale: 1.09;
+  }
+  .entry[data-seen] img,
+  .entry > div[data-tracking] img,
+  [data-scroll-card-image][data-tracking] img {
+    scale: 1.1;
+  }
+  [data-lens] {
+    cursor: crosshair;
+  }
+  .treatment-detail-image > img,
+  .treatment-detail-image > .optics,
+  .price-hero > img,
+  .testimonials-hero > img,
+  .skin-detail-hero > img,
+  .hair-detail-hero-photo,
+  .photo-story > img {
+    animation: breathe 6.5s ease-in-out alternate infinite;
+  }
+  @keyframes breathe {
+    from {
+      transform: scale(1.01);
+    }
+    to {
+      transform: scale(1.105);
+    }
+  }
+  .photo-story > img {
+    animation-name: gentlePan;
+  }
+  @keyframes gentlePan {
+    from {
+      translate: -2%;
+    }
+    to {
+      translate: 2%;
+    }
+  }
+  .treatment-detail-image:before,
+  .home-treatment-photo:before,
+  .guide:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: linear-gradient(
+      108deg,
+      transparent 40%,
+      #fff7dd66 49%,
+      #fff4e091 50%,
+      transparent 54%
+    );
+    animation: shinePass 5.8s linear infinite;
+    mix-blend-mode: screen;
+  }
+  @keyframes shinePass {
+    0%,
+    18% {
+      translate: -90% 0;
+    }
+    68%,
+    100% {
+      translate: 95% 0;
+    }
+  }
+  .guide {
+    position: relative;
+  }
+  .entry h2,
+  .entry > div > span {
+    animation: wordIn 0.8s 0.55s both;
+  }
+  .entry:hover h2 {
+    animation: labelBounce 0.66s ease-out;
+  }
+  @keyframes labelBounce {
+    35% {
+      translate: 0 -9px;
+    }
+    70% {
+      translate: 0 3px;
+    }
+  }
+  #nav > div {
+    animation: wordIn 0.65s both;
+  }
+  #nav > div:nth-child(2) {
+    animation-delay: 0.06s;
+  }
+  #nav > div:nth-child(3) {
+    animation-delay: 0.12s;
+  }
+  #nav > div:nth-child(4) {
+    animation-delay: 0.18s;
+  }
+  #nav > div:nth-child(5) {
+    animation-delay: 0.24s;
+  }
+  #nav > div:nth-child(6) {
+    animation-delay: 0.3s;
+  }
+  #nav > div:nth-child(7) {
+    animation-delay: 0.36s;
+  }
+  .eyebrow > span:first-child:after {
+    animation: starTurn 5s infinite;
+  }
+  @keyframes starTurn {
+    0%,
+    65% {
+      rotate: 0deg;
+    }
+    100% {
+      rotate: 180deg;
+    }
+  }
+  .eyebrow + h2 em,
+  main:not(:has(.cover)) h1 em,
+  .location-main h2 em,
+  .coming-soon {
+    background: linear-gradient(
+      105deg,
+      var(--red) 30%,
+      #c88157 48%,
+      var(--red) 65%
+    );
+    background-clip: text;
+    color: transparent;
+    background-size: 260% 100%;
+    animation: letterShine 5s infinite linear;
+  }
+  @keyframes letterShine {
+    from {
+      background-position: 130% 0;
+    }
+    to {
+      background-position: -20% 0;
+    }
+  }
+  main .coming-soon {
+    animation:
+      focusWords 5s infinite,
+      letterShine 5s infinite linear;
+  }
+  @keyframes focusWords {
+    0%,
+    100% {
+      filter: blur(4px);
+      letter-spacing: 0.13em;
+      opacity: 0.3;
+    }
+    20%,
+    83% {
+      filter: blur(0);
+      opacity: 1;
+      letter-spacing: 0.01em;
+    }
+  }
+  main .anatomy-detail > div,
+  main [role="status"]:not(:empty) {
+    animation: popIn 0.65s cubic-bezier(0.1, 1.5, 0.44, 1);
+  }
+  @keyframes popIn {
+    from {
+      opacity: 0;
+      scale: 0.88;
+      translate: 0 15px;
+    }
+  }
+  .lash-transition-hero img:last-child {
+    opacity: 1;
+    clip-path: circle(0% at 50% 50%);
+    transition: clip-path 1s cubic-bezier(0.55, 0, 0.2, 1);
+  }
+  .lash-transition-hero img:last-child.is-visible {
+    clip-path: circle(80% at 50% 50%);
+  }
+  .lash-transition-hero:hover span {
+    background: var(--red);
+    color: #fff;
+  }
+  .lash-transition-hero:hover img {
+    scale: 1.05;
+  }
+  .lash-transition-hero img {
+    transition: scale 0.9s ease;
+  }
+  [role="dialog"] img {
+    animation: galleryOpen 0.7s both;
+  }
+  @keyframes galleryOpen {
+    from {
+      opacity: 0.2;
+      clip-path: inset(0 49%);
+    }
+    to {
+      opacity: 1;
+      clip-path: inset(0);
+    }
+  }
+  main details::details-content {
+    interpolate-size: allow-keywords;
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size 0.45s,
+      content-visibility 0.45s allow-discrete;
+  }
+  main details[open]::details-content {
+    block-size: auto;
+  }
+  main details summary svg {
+    transition: rotate 0.4s;
+  }
+  main a[href$=".pdf"]:hover svg {
+    animation: flipMark 0.65s;
+  }
+  @keyframes flipMark {
+    to {
+      transform: perspective(250px) rotateY(360deg);
+    }
+  }
+}
+.atmosphere {
+  position: absolute;
+  pointer-events: none;
+  overflow: hidden;
+  inset: 0;
+}
+.atmosphere canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.atmosphere.wash {
+  opacity: 0.14;
+  mix-blend-mode: multiply;
+  mask-image: linear-gradient(95deg, black, transparent);
+}
+.model-loading {
+  height: 100%;
+  background: linear-gradient(100deg, #e7cec2 20%, #fff3ec 45%, #e7cec2 70%);
+  background-size: 230% 100%;
+  animation: modelLoad 1.5s infinite;
+}
+@keyframes modelLoad {
+  to {
+    background-position: 160%;
+  }
+}
+.atmosphere.bottle {
+  inset: 18% 3% auto auto;
+  width: 20%;
+  height: 64%;
+  z-index: 1;
+  filter: drop-shadow(10px 14px 25px #53162380);
+}
+@media (max-width: 700px) {
+  .atmosphere.bottle {
+    height: 60%;
+    inset: 0 3% auto auto;
+    width: 30%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* Cross-document transitions follow the destination content. */
+  html:has(header[data-route="/treatments"])::view-transition-new(root) {
+    animation: partCurtain 0.78s both;
+  }
+  @keyframes partCurtain {
+    from {
+      clip-path: inset(0 50%);
+    }
+    to {
+      clip-path: inset(0);
+    }
+  }
+  html:has(header[data-route="/dermaloca-facials"])::view-transition-new(root) {
+    animation: curvedOpen 0.8s both;
+  }
+  html:has(header[data-route="/location"])::view-transition-new(root) {
+    animation: irisOpen 0.68s both;
+  }
+  html:has(header[data-route="/clinical-studies"])::view-transition-new(root) {
+    animation: warmReveal 0.6s both;
+  }
+  html:has(.research-page)::view-transition-old(root) {
+    animation: turnPage 0.7s ease both;
+    transform-origin: left;
+    z-index: 1;
+  }
+  @keyframes turnPage {
+    to {
+      transform: perspective(1450px) rotateY(-93deg);
+      filter: brightness(0.8);
+    }
+  }
+  html:has(header[data-route="/testimonials"])::view-transition-new(root) {
+    animation: softFade 0.88s both;
+  }
+  @keyframes softFade {
+    from {
+      opacity: 0;
+    }
+  }
+  html:has(#gallery-library)::view-transition-new(root) {
+    animation: pixelPage 0.75s both;
+    mask-image: radial-gradient(closest-side, #000 100%, transparent 100%);
+    mask-repeat: round;
+  }
+  @keyframes pixelPage {
+    0% {
+      mask-size: 68px 68px;
+      opacity: 0;
+    }
+    75% {
+      mask-size: 8px 8px;
+    }
+    100% {
+      mask-size: 1px 1px;
+      mask-image: none;
+      opacity: 1;
+    }
+  }
+  html:has(
+      header[data-route="/treatments/skin-rejuvenation"]
+    )::view-transition-new(root) {
+    animation: signal 0.57s both;
+  }
+  @keyframes signal {
+    0% {
+      opacity: 0;
+      translate: -5% 0;
+    }
+    40% {
+      translate: 1.25% 0;
+      filter: hue-rotate(15deg);
+    }
+    48% {
+      translate: -1.2% 0;
+    }
+    56% {
+      translate: 0.3% 0;
+      opacity: 1;
+    }
+    100% {
+      translate: 0 0;
+    }
+  }
+  html:has(#home)::view-transition-new(root) {
+    animation: anamorphic 0.82s both;
+  }
+  @keyframes anamorphic {
+    from {
+      clip-path: inset(48% 0);
+      scale: 1.16;
+    }
+    to {
+      clip-path: inset(0);
+      scale: 1;
+    }
+  }
+  ::view-transition-group(*) {
+    animation-duration: 0.68s;
+  }
+  header[data-route="/clinical-studies/skin-typing"] + main h1 {
+    animation: scanType 0.54s 1.45s both;
+  }
+  @keyframes scanType {
+    0%,
+    100% {
+      text-shadow: none;
+    }
+    32% {
+      text-shadow:
+        -3px 0 #5dbabf,
+        3px 0 #c95669;
+      transform: skew(-6deg);
+    }
+    45% {
+      transform: skew(4deg);
+      text-shadow:
+        4px 0 #ac506b,
+        -3px 0 #69babf;
+    }
+  }
+}
+.image-loupe {
+  display: none;
+}
+.drop-service {
+  position: fixed;
+  z-index: 70;
+  bottom: 6vh;
+  left: 50%;
+  translate: -50% 0;
+  padding: 24px 40px;
+  border: 1px dashed currentColor;
+  border-radius: 80px;
+  box-shadow: 0 10px 42px #39102650;
+  color: white;
+  background: var(--red);
+  animation: dropZone 0.44s both;
+  transition:
+    scale 0.3s,
+    background 0.3s;
+}
+.drop-service[data-over="true"] {
+  background: #461623;
+  scale: 1.13;
+}
+.drop-service.picked {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  border: none;
+  padding: 12px 32px;
+}
+.drop-service.picked button {
+  font-size: 26px;
+}
+@keyframes dropZone {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.85);
+  }
+}
+.turn-photo {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 0.76s cubic-bezier(0.3, 0.6, 0.23, 1);
+}
+.turn-photo > span {
+  grid-area: 1/1;
+  backface-visibility: hidden;
+}
+.study-back {
+  background: radial-gradient(at bottom left, #b86870, #671f35);
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font: italic clamp(32px, 3vw, 62px) var(--display);
+  transform: rotateY(180deg);
+  border-radius: 22px;
+}
+.research-card {
+  perspective: 900px;
+}
+.research-card .turn-photo [data-scroll-card-image] {
+  transform: none;
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .research-card:hover .turn-photo,
+  .research-card:focus-visible .turn-photo {
+    transform: rotateY(180deg);
+  }
+  .entry .image-loupe {
+    display: block;
+    position: absolute;
+    inset: -4%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    clip-path: circle(0% at var(--px, 50%) var(--py, 50%));
+    transition:
+      clip-path 0.4s,
+      opacity 0.38s;
+    z-index: -2;
+    pointer-events: none;
+  }
+  .entry [data-tracking] .image-loupe {
+    clip-path: circle(25% at var(--px) var(--py));
+    opacity: 1;
+    background-size: 128% auto;
+    background-position: var(--px) var(--py);
+  }
+  .foil-card:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      125deg,
+      transparent 30%,
+      #ffce97aa 40%,
+      #e2fffecc 45%,
+      #de9dff9c 49%,
+      #ffd9a94f 55%,
+      transparent 62%
+    );
+    mix-blend-mode: screen;
+    translate: -95% 0;
+    transition: translate 1.15s;
+  }
+  .foil-card:hover:after {
+    translate: 90% 0;
+  }
+}
+.service-tour {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 5vw;
+  padding: 0 var(--pad);
+  background: radial-gradient(at 20% 60%, #9b4758, #3b1824 69%);
+  color: var(--cream);
+  overflow: hidden;
+}
+.tour-photos {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1.17;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.tour-photos:active {
+  cursor: grabbing;
+}
+.tour-photos canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.tour-fallback {
+  position: absolute;
+  inset: 14% 19%;
+  border-radius: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.tour-photos[data-ready] .tour-fallback {
+  visibility: hidden;
+}
+.tour-copy {
+  padding-block: 55px;
+}
+.tour-label {
+  animation: rise 0.65s both;
+}
+.tour-label p,
+.tour-copy .eyebrow {
+  color: #ffddcc;
+}
+.tour-label h2 {
+  font-size: clamp(42px, 5vw, 94px);
+  margin: 18px 0 0;
+}
+.tour-label a {
+  color: var(--cream);
+}
+.flight-controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+.flight-controls button {
+  padding: 12px;
+  border-radius: 50%;
+  border: 1px solid #ffdfca7a;
+}
+.flight-controls button:hover {
+  background: var(--cream);
+  color: var(--red);
+}
+@media (max-width: 760px) {
+  .service-tour {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .tour-copy {
+    padding: 12px 0 38px;
+  }
+  .tour-photos {
+    aspect-ratio: 1.3;
+  }
+}
+.image-burst {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+.cover-type {
+  position: relative;
+}
+.old-title {
+  position: absolute;
+  inset: 0;
+  animation: washOut 0.64s both;
+  pointer-events: none;
+  font: clamp(72px, min(9vw, 16vh), 166px)/0.92 var(--display);
+  letter-spacing: -0.025em;
+}
+.old-title em {
+  display: block;
+}
+@keyframes washOut {
+  from {
+    opacity: 0.66;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-18%) scale(1.04);
+    filter: blur(20px);
+    visibility: hidden;
+  }
+}
+@media (max-width: 700px) {
+  .old-title {
+    font-size: 16vw;
+  }
+}
+.tour-photos canvas {
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 14%,
+    #000 86%,
+    transparent
+  );
+}
+.lash-transition-hero[aria-busy="true"] span {
+  background: linear-gradient(110deg, var(--cream), #f4beab, var(--cream));
+  background-size: 200% auto;
+  animation: modelLoad 0.8s infinite;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .treatment-detail-intro .cta {
+    animation: wordIn 0.75s 0.55s both;
+  }
+  [data-scene="45"] canvas {
+    animation: floatBottle 4s ease-in-out infinite alternate;
+  }
+  @keyframes floatBottle {
+    to {
+      translate: 0 -8%;
+      rotate: -8deg;
+    }
+  }
+}

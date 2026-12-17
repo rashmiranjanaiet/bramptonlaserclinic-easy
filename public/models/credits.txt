@@ -1,0 +1,4 @@
+pirouette.bvh is a 30 fps resampling of the Three.js BVH loader example.
+https://github.com/mrdoob/three.js/blob/dev/examples/models/bvh/pirouette.bvh
+See three-license.txt for the Three.js license.
+welcome.wav is a synthesized voice sample for the Motion Studio.

@@ -1,0 +1,307 @@
+.treatment-detail {
+  background: #fff;
+}
+.treatment-detail-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6vw;
+  align-items: center;
+  margin-bottom: clamp(50px, 7vw, 110px);
+}
+.treatment-detail-intro > p {
+  font-size: clamp(24px, 2.5vw, 44px);
+  line-height: 1.3;
+  max-width: 24ch;
+}
+.treatment-detail-image {
+  position: relative;
+  aspect-ratio: 1.35;
+  overflow: hidden;
+  background: #f8f4f1;
+}
+.treatment-detail-image img {
+  object-fit: cover;
+}
+.treatment-detail-waist img {
+  object-position: center 22%;
+}
+.treatment-detail-sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 8vw;
+}
+.treatment-detail-sections section {
+  border-top: 1px solid #ddd;
+  padding-top: 25px;
+}
+.treatment-detail-sections h2 {
+  font-size: clamp(30px, 2.7vw, 48px);
+  margin: 0 0 18px;
+}
+.treatment-detail-sections p {
+  font-size: clamp(17px, 1.2vw, 21px);
+  line-height: 1.55;
+  color: #555;
+  max-width: 60ch;
+}
+.treatment-detail-actions {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 70px;
+}
+.treatment-detail-intro + .treatment-detail-actions {
+  margin-top: 0;
+}
+@media (max-width: 760px) {
+  .treatment-detail-intro,
+  .treatment-detail-sections {
+    grid-template-columns: 1fr;
+  }
+  .treatment-detail-intro {
+    gap: 25px;
+  }
+  .treatment-detail-intro > p {
+    margin-top: 0;
+  }
+  .treatment-detail-image {
+    aspect-ratio: 1.2;
+  }
+}
+.service-reel-link {
+  display: block;
+  cursor: pointer;
+}
+.service-reel-link .service-selected-image {
+  object-fit: cover;
+  animation: service-picture-in 0.35s ease-out both;
+}
+.service-reel-link span {
+  position: absolute;
+  z-index: 1;
+  right: 24px;
+  bottom: 24px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  color: #111;
+  background: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 8px 30px #0002;
+}
+.service-reel-link:hover span,
+.service-reel-link:focus-visible span {
+  background: var(--red);
+  color: #fff;
+}
+.service-reel-link span {
+  right: clamp(48px, 5vw, 100px);
+  max-width: calc(100% - 80px);
+  white-space: nowrap;
+}
+.treatments-image-hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  background: #fff;
+}
+.treatments-image-hero img {
+  object-fit: contain;
+}
+.treatments-image-heading {
+  position: absolute;
+  right: var(--pad);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 28px 38px;
+  background: rgb(255 255 255 / 24%);
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  max-width: 48%;
+  text-align: right;
+}
+.treatments-image-heading .eyebrow {
+  justify-content: flex-end;
+}
+.treatments-image-heading h1 {
+  font-size: clamp(52px, 6vw, 120px);
+  line-height: 1;
+  margin: 18px 0 0;
+}
+@media (max-width: 760px) {
+  .treatments-image-hero {
+    aspect-ratio: 1.6;
+  }
+  .treatments-image-hero img {
+    object-fit: cover;
+  }
+  .treatments-image-heading {
+    right: var(--pad);
+    max-width: 75%;
+    padding: 16px 20px;
+  }
+  .treatments-image-heading h1 {
+    font-size: clamp(42px, 10vw, 70px);
+  }
+}
+.home-treatment-carousel {
+  padding: clamp(70px, 8vw, 140px) 0;
+  background: #fff;
+  overflow: hidden;
+}
+.home-treatment-heading {
+  padding: 0 var(--pad);
+}
+.home-treatment-heading h2 {
+  margin: 18px 0 8px;
+  font-size: clamp(56px, 7vw, 130px);
+  line-height: 0.95;
+}
+.home-treatment-heading p {
+  color: #666;
+  font-size: 16px;
+  margin: 0 0 38px;
+}
+.home-treatment-track {
+  display: flex;
+  gap: clamp(16px, 2vw, 32px);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-inline: contain;
+  padding: 0 var(--pad) 25px;
+  scrollbar-width: thin;
+}
+.home-treatment-card {
+  flex: 0 0 calc((100% - 2 * var(--pad) - 2 * clamp(16px, 2vw, 32px)) / 3);
+  min-width: 0;
+  scroll-snap-align: start;
+  color: #111;
+  text-decoration: none;
+}
+.home-treatment-photo {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 45% 7% 42% 7% / 24% 7% 24% 7%;
+  background: #f5eeeb;
+}
+.home-treatment-photo img {
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+.home-treatment-card:hover img {
+  transform: scale(1.04);
+}
+.home-treatment-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 2px;
+}
+.home-treatment-label h3 {
+  font-size: clamp(21px, 2.1vw, 34px);
+  font-weight: 400;
+  margin: 0;
+}
+.home-treatment-label svg {
+  flex: none;
+  width: 25px;
+  height: 25px;
+}
+.home-treatment-card:hover .home-treatment-label {
+  color: var(--red);
+}
+.home-treatment-track {
+  scroll-padding-inline: var(--pad);
+}
+
+.lenis .home-treatment-track[data-lenis-prevent-horizontal] {
+  overscroll-behavior-y: auto;
+}
+@media (max-width: 900px) {
+  .home-treatment-card {
+    flex-basis: calc((100% - 2 * var(--pad) - 20px) / 2);
+  }
+}
+@media (max-width: 600px) {
+  .home-treatment-card {
+    flex-basis: 82%;
+  }
+  .home-treatment-photo {
+    aspect-ratio: 4 / 5;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-treatment-track {
+    scroll-behavior: auto;
+  }
+  .home-treatment-photo img {
+    transition: none;
+  }
+}
+.home-treatment-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+.home-treatment-controls p {
+  margin: 0;
+}
+.home-treatment-controls > div {
+  display: flex;
+  gap: 10px;
+}
+.home-treatment-controls button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  background: #fff;
+  color: #111;
+  cursor: pointer;
+}
+.home-treatment-controls button:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+#welcome,
+#clinical-studies {
+  padding-top: clamp(45px, 5vw, 85px);
+  padding-bottom: clamp(45px, 5vw, 85px);
+}
+#treatments,
+#technology > .blockpad {
+  padding-top: clamp(45px, 5vw, 85px);
+  padding-bottom: clamp(45px, 5vw, 85px);
+}
+@media (max-width: 760px) {
+  .price-sections,
+  #welcome,
+  #clinical-studies,
+  #treatments,
+  #technology > .blockpad {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+@keyframes service-picture-in {
+  from {
+    opacity: 0.45;
+    transform: scale(1.035);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-reel-link .service-selected-image {
+    animation: none;
+  }
+}

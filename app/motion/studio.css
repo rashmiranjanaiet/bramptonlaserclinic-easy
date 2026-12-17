@@ -1,0 +1,644 @@
+.studio {
+  padding: 3vw var(--pad);
+}
+.studio h1 {
+  font-size: clamp(54px, 6vw, 90px);
+  margin: 12px 0 28px;
+}
+.studio h1 em {
+  display: inline;
+}
+.playground {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 3vw;
+}
+.chooser select {
+  width: 100%;
+  background: var(--paper);
+  padding: 12px;
+  border-radius: 14px;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+.chooser button {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border-radius: 14px;
+  padding: 9px 15px;
+  font-size: 15px;
+  width: 100%;
+}
+.chooser small {
+  opacity: 0.7;
+}
+.chooser button:hover,
+.transport button:hover {
+  background: var(--paper);
+}
+.chooser button[aria-pressed="true"] {
+  background: var(--red);
+  color: white;
+}
+.transport {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  font-size: 14px;
+}
+.transport button {
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.transport button:last-child {
+  margin-left: auto;
+}
+.stage {
+  height: clamp(455px, 56vh, 720px);
+  background: radial-gradient(at top left, #9e5261, #411931 68%, #260f1b);
+  color: #fff5ec;
+  border-radius: 28px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  perspective: 950px;
+}
+.stage canvas {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+}
+.stage .cue {
+  position: absolute;
+  bottom: 14px;
+  max-width: 94%;
+  font-size: 13px;
+  background: #2c162bc9;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 28px;
+  text-align: center;
+}
+.print,
+.skeleton {
+  width: min(65%, 330px);
+  aspect-ratio: 1;
+  border-radius: 24px;
+  background-size: cover;
+  background-position: center;
+  animation: 1.7s ease both;
+}
+.skeleton {
+  background: linear-gradient(105deg, #eedfda 30%, #fff 50%, #eedfda 70%);
+  background-size: 300%;
+  animation: shine 2s infinite;
+}
+@keyframes shine {
+  to {
+    background-position: 150%;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes vanish {
+  60%,
+  85% {
+    opacity: 0;
+  }
+}
+@keyframes slideOn {
+  from {
+    translate: -100vw;
+  }
+}
+@keyframes slideOff {
+  60%,
+  80% {
+    translate: 100vw;
+  }
+}
+@keyframes closer {
+  from {
+    scale: 0.3;
+  }
+  to {
+    scale: 1.4;
+  }
+}
+@keyframes further {
+  from {
+    scale: 4;
+  }
+}
+@keyframes spring {
+  0%,
+  45%,
+  75%,
+  100% {
+    translate: 0 0;
+  }
+  25% {
+    translate: 0 -28%;
+  }
+  60% {
+    translate: 0 -14%;
+  }
+  88% {
+    translate: 0 -6%;
+  }
+}
+@keyframes turn {
+  from {
+    rotate: -360deg;
+  }
+}
+@keyframes flip {
+  from {
+    transform: rotateY(180deg);
+  }
+}
+@keyframes grow {
+  50% {
+    scale: 1.18;
+  }
+}
+.scrollDemo,
+.pointerDemo,
+.spread,
+.sheet,
+.controlDemo {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.scrollDemo {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.scrollDemo:after {
+  content: "Scroll to explore ↓";
+  position: sticky;
+  bottom: 18px;
+  margin-left: 5%;
+  padding: 8px 16px;
+  border-radius: 40px;
+  background: #39132d;
+  white-space: nowrap;
+}
+.pinned,
+.snapShot {
+  position: sticky;
+  top: 0;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-position: center;
+  background-blend-mode: multiply;
+  background-color: #926475;
+  font: clamp(42px, 6vw, 90px) var(--display);
+  text-align: center;
+}
+.pinned i {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 12px;
+  background: #ffcc96;
+}
+.snapShot {
+  position: relative;
+  background-size: cover;
+  scroll-snap-align: start;
+}
+[data-effect="17"] .scrollDemo {
+  scroll-snap-type: y mandatory;
+}
+[data-effect="13"] .scrollDemo {
+  display: flex;
+}
+[data-effect="13"] .snapShot {
+  flex: 0 0 80%;
+}
+[data-effect="13"] .scrollDemo:after {
+  content: "Swipe →";
+  position: absolute;
+  pointer-events: none;
+}
+.lettering,
+.spread b {
+  font: clamp(50px, 9vw, 168px)/1.14 var(--display);
+  letter-spacing: -0.02em;
+  white-space: pre;
+}
+.lettering span {
+  display: inline-block;
+}
+[data-effect="21"] span {
+  animation: appear 0.08s steps(1) both;
+}
+[data-effect="23"] span {
+  animation: rise 0.8s both;
+}
+[data-effect="24"] .lettering,
+[data-effect="69"] .sheet {
+  animation: fault 2s steps(2) infinite;
+}
+@keyframes fault {
+  0%,
+  25%,
+  37%,
+  100% {
+    transform: none;
+    text-shadow: none;
+  }
+  28%,
+  35% {
+    transform: skewX(12deg) translateX(5px);
+    text-shadow:
+      -8px 0 cyan,
+      7px 0 red;
+    filter: hue-rotate(90deg);
+  }
+}
+[data-effect="25"] span {
+  animation: spring 1.8s infinite;
+}
+[data-effect="26"] .lettering {
+  animation: melt 1.75s infinite;
+}
+@keyframes melt {
+  0%,
+  100% {
+    filter: blur(16px);
+    opacity: 0.3;
+    letter-spacing: 0.1em;
+  }
+  25%,
+  75% {
+    filter: blur(0);
+    opacity: 1;
+  }
+}
+[data-effect="27"] .lettering {
+  position: absolute;
+  left: 0;
+  animation: roll 16s linear infinite;
+}
+@keyframes roll {
+  to {
+    translate: -50%;
+  }
+}
+[data-effect="28"] .lettering {
+  background: linear-gradient(100deg, #e89093, #fff7ca, #dc6b88, #ffd6ee);
+  background-size: 300%;
+  background-clip: text;
+  color: transparent;
+  animation: shine 4s linear infinite alternate;
+}
+[data-effect="29"] span {
+  animation: kinetic 2s infinite;
+}
+@keyframes kinetic {
+  50% {
+    transform: scaleY(1.6) skew(-14deg);
+    translate: 0 -20%;
+  }
+}
+[data-effect="30"] span {
+  animation: type3 3s infinite;
+}
+@keyframes type3 {
+  to {
+    transform: perspective(450px) rotateX(360deg);
+  }
+}
+.pointerDemo {
+  --x: 50%;
+  --y: 50%;
+  touch-action: none;
+  cursor: none;
+}
+.pointerDemo div,
+.spread,
+.sheet,
+[data-effect="68"] i {
+  background: center/cover url("/images/service-selector/05.webp");
+}
+.pointerDemo div {
+  position: absolute;
+  inset: -8%;
+  opacity: 0.5;
+}
+.pointerDemo b,
+.pointerDemo i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  translate: -50% -50%;
+  font-size: 55px;
+  pointer-events: none;
+}
+.pointerDemo i {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffdfa9;
+}
+[data-effect="33"] b {
+  background: var(--red);
+  font-size: 18px;
+  padding: 20px;
+  border-radius: 50px;
+  left: calc(40% + var(--x) * 0.2);
+  top: calc(40% + var(--y) * 0.2);
+  transition: 0.2s;
+}
+[data-effect="34"] .pointerDemo div {
+  translate: calc(5% - var(--x) * 0.1) calc(5% - var(--y) * 0.1);
+  opacity: 1;
+}
+[data-effect="35"] .pointerDemo:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at var(--x) var(--y),
+    transparent,
+    #140d17ea 170px
+  );
+}
+[data-effect="36"] .pointerDemo i {
+  background: none;
+  border: 1px solid white;
+}
+[data-effect="38"] .pointerDemo div {
+  inset: 0;
+  opacity: 1;
+  clip-path: circle(125px at var(--x) var(--y));
+}
+[data-effect="39"] b {
+  transition: all 0.5s cubic-bezier(0.3, 1.95, 0.4, 1);
+}
+[data-effect="40"] .pointerDemo div {
+  inset: 0;
+  opacity: 1;
+  transform-origin: var(--x) var(--y);
+  transform: scale(1.36) skew(-12deg);
+}
+.spread {
+  background-image: url("/images/service-selector/02.webp");
+}
+.sheet {
+  animation: 1.65s both ease-in-out;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+}
+[data-effect="61"] .sheet {
+  animation-name: curtain;
+}
+@keyframes curtain {
+  to {
+    clip-path: inset(0 50%);
+  }
+  from {
+    clip-path: inset(0);
+  }
+}
+[data-effect="62"] .sheet {
+  animation-name: flood;
+}
+@keyframes flood {
+  0% {
+    border-radius: 0;
+  }
+  55% {
+    border-radius: 60% 30% 0 0;
+    rotate: 10deg;
+  }
+  100% {
+    translate: 0 125%;
+  }
+}
+[data-effect="63"] .sheet {
+  animation-name: circleOff;
+}
+@keyframes circleOff {
+  from {
+    clip-path: circle(80%);
+  }
+  to {
+    clip-path: circle(0);
+  }
+}
+[data-effect="64"] .sheet {
+  animation-name: wipe;
+}
+@keyframes wipe {
+  from {
+    clip-path: polygon(0 0, 125% 0, 100% 100%, 0 100%);
+  }
+  to {
+    clip-path: polygon(0 0, 0 0, -25% 100%, 0 100%);
+  }
+}
+[data-effect="65"] .sheet {
+  transform-origin: left;
+  animation-name: pageTurn;
+}
+@keyframes pageTurn {
+  to {
+    transform: perspective(1500px) rotateY(-105deg);
+  }
+}
+[data-effect="66"] .sheet,
+[data-effect="67"] .sheet {
+  animation-name: disappear;
+}
+@keyframes disappear {
+  to {
+    opacity: 0;
+  }
+}
+.spread b {
+  position: absolute;
+  left: 6%;
+  bottom: 10%;
+  animation: shared 1.65s both;
+  text-shadow: 0 1px 15px #532427;
+}
+@keyframes shared {
+  from {
+    bottom: 65%;
+    scale: 0.55;
+    transform-origin: left;
+  }
+}
+[data-effect="68"] .sheet {
+  background: none;
+}
+[data-effect="68"] i {
+  background-size: 1000% 800%;
+  animation: disappear 0.5s both;
+}
+[data-effect="69"] .sheet {
+  animation:
+    fault 1s steps(3),
+    disappear 0.4s 0.3s both;
+}
+[data-effect="70"] .sheet {
+  animation-name: cinema;
+}
+@keyframes cinema {
+  to {
+    scale: 1.5;
+    clip-path: inset(50% 0);
+    opacity: 0;
+  }
+  from {
+    clip-path: inset(0);
+  }
+}
+.controlDemo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.controlDemo button,
+.controlDemo output {
+  background: var(--cream);
+  color: var(--red);
+  padding: 18px 28px;
+  border-radius: 40px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.45s;
+}
+.controlDemo i {
+  display: block;
+  background: var(--red);
+  transition: 0.4s;
+}
+[data-effect="71"] i {
+  position: absolute;
+  top: var(--py);
+  left: var(--px);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  animation: splash 0.7s both;
+}
+@keyframes splash {
+  to {
+    scale: 30;
+    opacity: 0;
+  }
+}
+[data-effect="72"] .controlDemo button,
+[data-effect="73"] .controlDemo button {
+  width: 240px;
+  height: 280px;
+  border-radius: 24px;
+  font: 38px var(--display);
+}
+[data-effect="73"] .controlDemo button {
+  transform-style: preserve-3d;
+  overflow: visible;
+}
+[data-effect="73"] span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  backface-visibility: hidden;
+}
+[data-effect="73"] span + span,
+[data-effect="73"] [data-on="true"] button {
+  transform: rotateY(180deg);
+}
+[data-effect="74"] .controlDemo button:after {
+  content: "";
+  position: absolute;
+  bottom: 12px;
+  left: 12%;
+  width: 28%;
+  height: 2px;
+  background: currentColor;
+  transition: 0.4s;
+}
+[data-effect="74"] [data-on="true"] button:after {
+  left: 48%;
+  width: 41%;
+}
+[data-effect="75"] i {
+  width: 48px;
+  height: 2px;
+  margin: 10px;
+}
+[data-effect="75"] [data-on="true"] i:first-child {
+  transform: translateY(6px) rotate(45deg);
+}
+[data-effect="75"] [data-on="true"] i + i {
+  transform: translateY(-6px) rotate(-45deg);
+}
+.controlDemo div {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: 0.5s;
+  width: min(85%, 340px);
+}
+.controlDemo p {
+  overflow: hidden;
+  color: white;
+  margin: 0;
+  text-align: center;
+}
+.controlDemo[data-on="true"] div {
+  grid-template-rows: 1fr;
+  margin-top: 18px;
+}
+.controlDemo output {
+  position: absolute;
+  bottom: 24px;
+  animation: rise 0.5s;
+}
+[data-effect="80"] .controlDemo button {
+  touch-action: none;
+  cursor: grab;
+  transition: 0.09s;
+}
+@media (max-width: 780px) {
+  .studio {
+    padding-top: 32px;
+  }
+  .playground {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chooser > div {
+    display: flex;
+    overflow: auto;
+  }
+  .chooser button {
+    white-space: nowrap;
+  }
+  .stage {
+    height: 52svh;
+  }
+  .transport {
+    font-size: 12px;
+  }
+  .transport button {
+    padding: 6px;
+  }
+}

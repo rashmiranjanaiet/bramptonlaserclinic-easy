@@ -1,0 +1,188 @@
+.vessels-hero {
+  position: relative;
+  aspect-ratio: 3 / 1;
+  max-height: 720px;
+  background: #fff;
+  overflow: hidden;
+}
+.vessels-hero img {
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.vessels-hero img.is-active {
+  opacity: 1;
+}
+.vessels-content {
+  background: #fff;
+}
+.vessels-content h1 {
+  font-size: clamp(48px, 5vw, 95px);
+  margin: 25px 0;
+}
+.vessels-content h2 {
+  font-size: clamp(35px, 3.5vw, 65px);
+  margin: 65px 0 25px;
+}
+.vessels-content p {
+  font-size: clamp(17px, 1.2vw, 22px);
+  line-height: 1.55;
+  color: #555;
+  max-width: 85ch;
+}
+.vessels-diagrams {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 6vw;
+  margin: 80px 0;
+}
+.vessels-diagrams > div:first-child {
+  align-self: start;
+  position: sticky;
+  top: calc(var(--head) + 30px);
+}
+.vessels-diagrams .cta {
+  display: inline-flex;
+  margin-top: 25px;
+}
+.vessels-diagrams figure {
+  margin: 0 0 34px;
+  border: 1px solid #edd5d5;
+  padding: 15px;
+}
+.vessels-diagrams figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.vessels-diagrams figcaption {
+  font-size: 14px;
+  color: #666;
+  margin-top: 12px;
+}
+@media (max-width: 760px) {
+  .vessels-hero {
+    aspect-ratio: 2 / 1;
+  }
+  .vessels-diagrams {
+    grid-template-columns: 1fr;
+  }
+  .vessels-diagrams > div:first-child {
+    position: static;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vessels-hero img {
+    transition: none;
+  }
+}
+.vessels-studies {
+  margin: 90px 0 110px;
+}
+.vessels-studies-heading {
+  margin-bottom: 30px;
+}
+.vessels-studies-heading p {
+  margin: 0;
+  color: #d51b25;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 13px;
+}
+.vessels-studies-heading h2 {
+  margin: 8px 0 5px;
+}
+.vessels-studies-heading span {
+  color: #666;
+  font-size: 18px;
+}
+.vessels-study-list {
+  display: grid;
+  gap: 12px;
+}
+.vessels-study {
+  display: grid;
+  grid-template-columns: 55px 1fr auto;
+  gap: 20px;
+  align-items: center;
+  padding: 24px 30px;
+  background: linear-gradient(100deg, #fff9f9, #f8e2e5);
+  border-left: 3px solid #d51b25;
+  color: #181818;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+.vessels-study:hover {
+  transform: translateX(4px);
+  background: #f8dfe3;
+}
+.vessels-study-number {
+  font-size: 15px;
+  color: #b51b25;
+}
+.vessels-study-copy {
+  display: grid;
+  gap: 8px;
+}
+.vessels-study-copy strong {
+  font-size: clamp(17px, 1.3vw, 23px);
+  line-height: 1.3;
+  font-weight: 500;
+}
+.vessels-study-copy small {
+  font-size: 14px;
+  color: #666;
+}
+.vessels-study-pdf {
+  font-size: 15px;
+  font-weight: 700;
+  color: #bc1020;
+  border: 1px solid #bc1020;
+  padding: 10px 13px;
+  white-space: nowrap;
+}
+.lash-transition-hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  overflow: hidden;
+  background: #fff;
+}
+.lash-transition-hero img {
+  object-fit: contain;
+}
+.lash-transition-hero img:last-child {
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+.lash-transition-hero img:last-child.is-visible {
+  opacity: 1;
+}
+.lash-detail-title {
+  font-size: clamp(45px, 5vw, 90px);
+  margin: 0 0 55px;
+}
+@media (max-width: 760px) {
+  .vessels-study {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 20px;
+  }
+  .vessels-study-number {
+    display: none;
+  }
+  .vessels-study-pdf {
+    align-self: start;
+  }
+  .lash-transition-hero {
+    aspect-ratio: 2 / 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lash-transition-hero img:last-child,
+  .vessels-study {
+    transition: none;
+  }
+}

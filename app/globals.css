@@ -1,0 +1,15 @@
+/* Preserve cascade order when adding shared styles. */
+@import "tailwindcss";
+@import "./styles/base-and-header.css";
+@import "./styles/home-and-shared.css";
+@import "./styles/responsive.css";
+@import "./styles/inner-pages.css";
+@import "./styles/hero-and-pricing.css";
+@import "./styles/treatments.css";
+@import "./styles/hair-removal.css";
+@import "./styles/skin-and-comparisons.css";
+@import "./styles/facial-vessels-and-lashes.css";
+@import "./styles/atelier.css";
+@import "./styles/movement.css";
+
+@import "./styles/discovery.css";
